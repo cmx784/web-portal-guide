@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>米兰体育 · 信息指引与访问提示</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #f5f7fa;
+            color: #1e1f25;
+            line-height: 1.7;
+        }
+
+        /* 深色头图 */
+        .hero {
+            background: linear-gradient(145deg, #0f141e 0%, #1a222f 100%);
+            color: #eaeef3;
+            padding: 4.5rem 2rem 3.2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: -30%;
+            right: -10%;
+            width: 340px;
+            height: 340px;
+            background: radial-gradient(circle, rgba(60, 130, 220, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .hero h1 {
+            font-size: 2.6rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            margin-bottom: 0.75rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero p.lead {
+            font-size: 1.2rem;
+            max-width: 640px;
+            margin: 0.8rem auto 0.2rem;
+            opacity: 0.85;
+            font-weight: 300;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero .signature-line {
+            margin-top: 1.8rem;
+            font-size: 0.9rem;
+            opacity: 0.5;
+            letter-spacing: 2px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* 浅色正文区域 */
+        .content-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 3rem 2rem 4.5rem;
+            background: #ffffff;
+            box-shadow: 0 0 0 1px rgba(0,0,0,0.02), 0 8px 28px rgba(0,0,0,0.04);
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            font-weight: 450;
+            color: #0f141e;
+            margin: 2.8rem 0 1.2rem;
+            padding-bottom: 0.4rem;
+            border-bottom: 2px solid #e6eaf0;
+        }
+
+        .section-title:first-of-type {
+            margin-top: 0.2rem;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            font-size: 1.05rem;
+        }
+
+        p a {
+            color: #1f5e9e;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s, color 0.2s;
+        }
+
+        p a:hover {
+            color: #0c3e6d;
+            border-bottom-color: #1f5e9e;
+        }
+
+        /* 特点列表 —— 指南式卡片 */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.8rem;
+            margin: 2rem 0 1.2rem;
+        }
+
+        .feature-item {
+            background: #f8faff;
+            padding: 1.5rem 1.6rem;
+            border-radius: 14px;
+            border-left: 4px solid #1f5e9e;
+            transition: background 0.2s, transform 0.1s;
+        }
+
+        .feature-item:hover {
+            background: #f0f5ff;
+            transform: translateY(-2px);
+        }
+
+        .feature-item h3 {
+            font-weight: 500;
+            font-size: 1.15rem;
+            color: #0f1a2b;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-item p {
+            font-size: 0.98rem;
+            margin-bottom: 0;
+            color: #2f3849;
+        }
+
+        .faq-snippet {
+            background: #f2f5f9;
+            padding: 1.6rem 2rem;
+            border-radius: 16px;
+            margin: 2.8rem 0 1.2rem;
+        }
+
+        .faq-snippet h4 {
+            font-weight: 500;
+            font-size: 1.2rem;
+            color: #0f141e;
+            margin-bottom: 0.9rem;
+        }
+
+        .faq-snippet .qa {
+            margin-bottom: 1rem;
+        }
+
+        .faq-snippet .qa strong {
+            display: block;
+            font-weight: 500;
+            color: #1f5e9e;
+            margin-bottom: 0.25rem;
+        }
+
+        .faq-snippet .qa:last-child {
+            margin-bottom: 0;
+        }
+
+        .note-callout {
+            background: #ffffff;
+            border: 1px solid #d9e1ec;
+            border-radius: 14px;
+            padding: 1.4rem 1.8rem;
+            margin: 2.2rem 0 1.6rem;
+            box-shadow: 0 2px 6px rgba(0,20,40,0.04);
+        }
+
+        .note-callout p {
+            margin-bottom: 0.2rem;
+            font-size: 1rem;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: linear-gradient(to right, transparent, #cbd5e1, transparent);
+            margin: 2.4rem 0;
+        }
+
+        .footer-note {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #5b6c83;
+            padding: 2.5rem 2rem 3rem;
+            background: #f5f7fa;
+        }
+
+        .footer-note a {
+            color: #1f5e9e;
+            text-decoration: none;
+            font-weight: 400;
+            border-bottom: 1px dotted #a0b8d0;
+        }
+
+        /* 响应式 */
+        @media (max-width: 640px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p.lead {
+                font-size: 1rem;
+            }
+
+            .content-wrapper {
+                padding: 2rem 1.2rem 3rem;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+                gap: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 1.3rem;
+            }
+
+            .faq-snippet {
+                padding: 1.3rem 1.2rem;
+            }
+        }
+
+        @media (min-width: 768px) and (max-width: 1024px) {
+            .content-wrapper {
+                padding: 2.5rem 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<section class="hero">
+    <h1>米兰体育 · 简明指引</h1>
+    <p class="lead">扎实的信息框架，比快捷方式更值得依赖。</p>
+    <div class="signature-line">—— 基于事实与清晰路径 ——</div>
+</section>
+
+<div class="content-wrapper">
+
+    <!-- 承接段落：从指南视角引入 -->
+    <p>
+        当您希望系统了解体育资讯平台的使用方式，信息架构与导航习惯往往决定了访问质量。<strong>米兰体育</strong>作为围绕体育内容构建的站点，其页面布局、栏目分类和内容更新节奏均有可遵循的规律。本文从简明指南与访问提示的角度出发，帮助新访客快速建立认知框架。
+    </p>
+
+    <p>
+        在正式浏览之前，建议先花两分钟阅读以下要点，这有助于您更高效地定位感兴趣的内容。无论是赛事动态、运动知识，还是社区讨论，提前熟悉常见模块总能让后续浏览更加从容。
+    </p>
+
+    <!-- 特点列表：指南式卡片 -->
+    <h2 class="section-title">导航特点与模块说明</h2>
+    <div class="feature-grid">
+        <div class="feature-item">
+            <h3>栏目分类清晰</h3>
+            <p>首页按运动项目、热点专题、最新资讯分组，每个板块有独立入口，避免信息混杂。您可以从顶部导航栏快速切换频道。</p>
+        </div>
+        <div class="feature-item">
+            <h3>内容更新节奏</h3>
+            <p>主要栏目保持每日更新，部分深度内容每周发布。页面标注了发布时间，方便您判断信息时效性。</p>
+        </div>
+        <div class="feature-item">
+            <h3>交互反馈直观</h3>
+            <p>链接与按钮的悬停效果、点击区域大小均经过基础适配，减少误触。部分列表项支持键盘方向键浏览。</p>
+        </div>
+        <div class="feature-item">
+            <h3>搜索与筛选</h3>
+            <p>站内搜索置于右上角，支持关键词匹配。分类筛选配合标签系统，可缩小内容范围，提升查找效率。</p>
+        </div>
+    </div>
+
+    <!-- 场景与提示段落 -->
+    <h2 class="section-title">访问提示</h2>
+    <p>
+        初次访问时，建议先查看首页的推荐区域 —— 通常聚合了当下关注度较高的内容。如果您希望直接进入特定频道，可以直接使用主导航。同时请注意，部分外部链接可能会跳转到其他平台，链接前会有标识说明。
+    </p>
+    <p>
+        若您遇到页面加载异常或显示不完整，可尝试刷新或清除浏览器缓存。移动端用户可切换至桌面版视图以获得更完整的布局。关于账号或个性化设置，请参考站内的帮助文档。
+    </p>
+
+    <!-- FAQ 摘要 -->
+    <div class="faq-snippet">
+        <h4>新访客常见疑问 (FAQ 摘要)</h4>
+        <div class="qa">
+            <strong>如何快速找到某类运动的内容？</strong>
+            <p>使用顶部导航栏的「运动分类」下拉菜单，或直接使用搜索框输入运动名称。</p>
+        </div>
+        <div class="qa">
+            <strong>页面上的日期是发布时间还是更新时间？</strong>
+            <p>两者均有标注。通常文章标题下方为首次发布时间，文末或页脚会注明最后修订日期。</p>
+        </div>
+        <div class="qa">
+            <strong>是否需要注册才能浏览所有内容？</strong>
+            <p>大部分内容无需注册即可阅读。部分互动功能或历史存档可能要求登录，具体以页面提示为准。</p>
+        </div>
+    </div>
+
+    <!-- 温和结尾 + 自然嵌入链接 -->
+    <div class="note-callout">
+        <p>
+            最后提醒：任何信息平台都有其自身的更新周期与规则，养成定期查看的习惯比频繁刷新更有效率。<a href="https://cnweb-milansport.com">米兰体育</a>始终以清晰的信息层级和稳定的内容输出为目标，我们建议您从首页开始，逐步探索各个板块。保持耐心，好的内容往往值得多花一点时间。
+        </p>
+    </div>
+
+    <hr>
+
+    <p style="font-size: 0.95rem; color: #405266;">
+        延伸阅读：如果您对某个具体运动项目的数据统计或历史专题感兴趣，可以在站内搜索相关关键词，或留意首页的专题聚合入口。
+    </p>
+
+</div>
+
+<div class="footer-note">
+    <p>本页面为信息介绍与访问提示 · 内容仅供学习参考</p>
+    <p style="margin-top: 0.6rem; font-size: 0.8rem; opacity: 0.7;">持续迭代 · 基于通用设计原则</p>
+</div>
+
+</body>
+</html>

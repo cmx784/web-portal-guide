@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>九游娱乐 — 站点介绍与可信说明</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #fafafa;
+      color: #1e1e1e;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 4rem 2rem 3rem;
+    }
+
+    /* hero */
+    .hero {
+      margin-bottom: 3.5rem;
+      border-bottom: 1px solid #e5e5e5;
+      padding-bottom: 2.5rem;
+    }
+
+    .hero h1 {
+      font-size: 2.4rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 1rem;
+      color: #111;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #444;
+      max-width: 680px;
+      margin-top: 0.5rem;
+    }
+
+    .hero .subnote {
+      font-size: 0.9rem;
+      color: #777;
+      margin-top: 1.2rem;
+    }
+
+    /* section base */
+    section {
+      margin-top: 3rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-bottom: 1.25rem;
+      color: #1a1a1a;
+      border-left: 4px solid #222;
+      padding-left: 1rem;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+      color: #2a2a2a;
+    }
+
+    p, li {
+      font-size: 1rem;
+      color: #333;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    li {
+      padding: 0.4rem 0 0.4rem 1.5rem;
+      position: relative;
+    }
+
+    li::before {
+      content: "·";
+      position: absolute;
+      left: 0.2rem;
+      font-weight: 700;
+      color: #888;
+    }
+
+    /* advantage cards */
+    .advantage-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .advantage-card {
+      background: #ffffff;
+      border: 1px solid #ececec;
+      border-radius: 12px;
+      padding: 1.5rem 1.25rem;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.02);
+      transition: box-shadow 0.2s;
+    }
+
+    .advantage-card:hover {
+      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+    }
+
+    .advantage-card h3 {
+      margin-bottom: 0.6rem;
+      font-size: 1.1rem;
+    }
+
+    .advantage-card p {
+      font-size: 0.95rem;
+      color: #4a4a4a;
+    }
+
+    /* faq summary */
+    .faq-item {
+      margin-bottom: 1.2rem;
+      padding: 0.75rem 0;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .faq-item strong {
+      display: block;
+      font-weight: 600;
+      color: #111;
+      margin-bottom: 0.2rem;
+    }
+
+    .faq-item p {
+      margin: 0;
+      color: #4a4a4a;
+    }
+
+    .faq-more {
+      margin-top: 1.2rem;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    /* bottom links */
+    .bottom-links {
+      margin-top: 3.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid #e0e0e0;
+      text-align: center;
+      font-size: 0.95rem;
+      color: #666;
+    }
+
+    .bottom-links a {
+      color: #1a1a1a;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+      text-decoration-color: #aaa;
+      transition: color 0.2s;
+    }
+
+    .bottom-links a:hover {
+      color: #000;
+      text-decoration-color: #000;
+    }
+
+    .bottom-links .sep {
+      margin: 0 0.7rem;
+      color: #ccc;
+    }
+
+    .inline-link {
+      color: #1a1a1a;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+      text-decoration-color: #bbb;
+      transition: color 0.2s;
+    }
+
+    .inline-link:hover {
+      color: #000;
+      text-decoration-color: #000;
+    }
+
+    /* responsive */
+    @media (max-width: 600px) {
+      .page {
+        padding: 2.5rem 1.25rem 2rem;
+      }
+
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+
+      .hero p {
+        font-size: 1rem;
+      }
+
+      .advantage-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+
+      h2 {
+        font-size: 1.3rem;
+        padding-left: 0.75rem;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .hero h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- hero -->
+  <header class="hero">
+    <h1>九游娱乐 · 站点说明</h1>
+    <p>
+      <a href="https://cn-hub-jiuyou.com" class="inline-link">九游娱乐</a> 定位于提供清晰、可信的线上娱乐信息聚合与索引服务。
+      本站重点在于帮助用户快速了解平台结构、内容分区与基础规则，不涉及直接运营或交易处理。
+    </p>
+    <p class="subnote">持续维护 · 信息透明 · 2025</p>
+  </header>
+
+  <!-- 优势区 -->
+  <section>
+    <h2>平台优势与定位</h2>
+    <div class="advantage-grid">
+      <div class="advantage-card">
+        <h3>信息结构化</h3>
+        <p>站点对娱乐内容进行模块化归类，页面层级清晰，方便用户根据兴趣快速定位对应区域。</p>
+      </div>
+      <div class="advantage-card">
+        <h3>规则前置说明</h3>
+        <p>在显著位置展示使用条款、年龄限制及合规提示，帮助用户在使用前充分了解边界。</p>
+      </div>
+      <div class="advantage-card">
+        <h3>索引而非运营</h3>
+        <p>本站不处理充值、提现或账户管理，仅作为信息导航与入口汇总，降低用户决策负荷。</p>
+      </div>
+      <div class="advantage-card">
+        <h3>持续更新维护</h3>
+        <p>内容随平台调整定期复核，保证链接有效、描述准确，避免过时或误导性信息。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 说明区 -->
+  <section>
+    <h2>站点性质与可信说明</h2>
+    <p>
+      <a href="https://cn-hub-jiuyou.com" class="inline-link">九游娱乐</a> 是一个非官方的信息聚合页面，所有内容均基于公开资料整理。
+      我们与平台运营方之间不存在代理、合伙或雇佣关系。页面中出现的功能描述、分类名称均引用自平台自身公开信息。
+    </p>
+    <p style="margin-top: 0.8rem;">
+      本站不会以任何形式收集用户的账户密码、支付凭证或敏感个人数据。对于跳转至第三方平台后的行为，用户应自行审慎判断。
+      如发现信息存在偏差或链接失效，欢迎通过页面底部联络渠道反馈，我们将及时核实并修正。
+    </p>
+  </section>
+
+  <!-- FAQ 摘要 -->
+  <section>
+    <h2>常见疑问摘要</h2>
+    <div class="faq-item">
+      <strong>▸ 本站是否代表官方？</strong>
+      <p>不。本站为独立维护的索引说明页，不隶属于任何运营实体，所有内容仅供参考。</p>
+    </div>
+    <div class="faq-item">
+      <strong>▸ 如何确认平台合法性？</strong>
+      <p>用户可直接访问 <a href="https://cn-hub-jiuyou.com" class="inline-link">九游娱乐</a> 查看其公示证照与监管信息，本站不代为核验。</p>
+    </div>
+    <div class="faq-item">
+      <strong>▸ 信息多久更新一次？</strong>
+      <p>原则上每月进行一次完整复核，若遇结构变动或重要政策更新会提前发布勘误说明。</p>
+    </div>
+    <div class="faq-more">
+      更多疑问可参考站内帮助页面或直接联系维护团队。
+    </div>
+  </section>
+
+  <!-- 底部链接 + 备案/声明 -->
+  <footer class="bottom-links">
+    <a href="https://cn-hub-jiuyou.com">九游娱乐</a>
+    <span class="sep">|</span>
+    <span>站点索引说明</span>
+    <span class="sep">|</span>
+    <span>信息反馈</span>
+    <div style="margin-top: 1.2rem; font-size: 0.85rem; color: #999;">
+      本页内容仅供信息参考，不构成任何形式的使用建议或担保。
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
